@@ -1,0 +1,483 @@
+{
+  "name": "Demo - Dynamic Cold Caller (Vapi)",
+  "flow": [
+    {
+      "id": 1,
+      "module": "google-sheets:filterRows",
+      "version": 2,
+      "parameters": {},
+      "mapper": {
+        "from": "REPLACE_WITH_FROM",
+        "filter": [
+          [
+            {
+              "a": "REPLACE_WITH_A",
+              "b": "REPLACE_WITH_B",
+              "o": "REPLACE_WITH_O"
+            }
+          ]
+        ],
+        "sheetId": "REPLACE_WITH_SHEETID",
+        "sortOrder": "asc",
+        "spreadsheetId": "REPLACE_WITH_SPREADSHEETID",
+        "tableFirstRow": "REPLACE_WITH_TABLEFIRSTROW",
+        "includesHeaders": true,
+        "valueRenderOption": "REPLACE_WITH_VALUERENDEROPTION",
+        "dateTimeRenderOption": "REPLACE_WITH_DATETIMERENDEROPTION"
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 7,
+      "module": "builtin:BasicAggregator",
+      "version": 1,
+      "parameters": {
+        "feeder": 1
+      },
+      "mapper": {
+        "0": "{{1.`0`}}",
+        "1": "{{1.`1`}}",
+        "2": "{{1.`2`}}",
+        "3": "{{1.`3`}}",
+        "4": "{{1.`4`}}",
+        "5": "{{1.`5`}}",
+        "6": "{{1.`6`}}",
+        "7": "{{1.`7`}}",
+        "8": "{{1.`8`}}",
+        "9": "{{1.`9`}}",
+        "10": "{{1.`10`}}",
+        "11": "{{1.`11`}}",
+        "12": "{{1.`12`}}",
+        "13": "{{1.`13`}}",
+        "14": "{{1.`14`}}",
+        "15": "{{1.`15`}}",
+        "16": "{{1.`16`}}",
+        "17": "{{1.`17`}}",
+        "18": "{{1.`18`}}",
+        "19": "{{1.`19`}}",
+        "20": "{{1.`20`}}",
+        "21": "{{1.`21`}}",
+        "22": "{{1.`22`}}",
+        "23": "{{1.`23`}}",
+        "24": "{{1.`24`}}",
+        "25": "{{1.`25`}}",
+        "26": "{{1.`26`}}",
+        "27": "{{1.`27`}}",
+        "28": "{{1.`28`}}",
+        "29": "{{1.`29`}}",
+        "30": "{{1.`30`}}",
+        "31": "{{1.`31`}}",
+        "32": "{{1.`32`}}",
+        "33": "{{1.`33`}}",
+        "34": "{{1.`34`}}",
+        "35": "{{1.`35`}}",
+        "36": "{{1.`36`}}",
+        "37": "{{1.`37`}}",
+        "38": "{{1.`38`}}",
+        "39": "{{1.`39`}}",
+        "40": "{{1.`40`}}",
+        "41": "{{1.`41`}}",
+        "42": "{{1.`42`}}",
+        "43": "{{1.`43`}}",
+        "44": "{{1.`44`}}",
+        "45": "{{1.`45`}}",
+        "46": "{{1.`46`}}",
+        "47": "{{1.`47`}}",
+        "48": "{{1.`48`}}",
+        "49": "{{1.`49`}}",
+        "50": "{{1.`50`}}",
+        "51": "{{1.`51`}}",
+        "52": "{{1.`52`}}",
+        "53": "{{1.`53`}}",
+        "54": "{{1.`54`}}",
+        "55": "{{1.`55`}}",
+        "56": "{{1.`56`}}",
+        "57": "{{1.`57`}}",
+        "58": "{{1.`58`}}",
+        "59": "{{1.`59`}}",
+        "60": "{{1.`60`}}",
+        "61": "{{1.`61`}}",
+        "62": "{{1.`62`}}",
+        "63": "{{1.`63`}}",
+        "64": "{{1.`64`}}",
+        "65": "{{1.`65`}}",
+        "66": "{{1.`66`}}",
+        "67": "{{1.`67`}}",
+        "68": "{{1.`68`}}",
+        "69": "{{1.`69`}}",
+        "70": "{{1.`70`}}",
+        "71": "{{1.`71`}}",
+        "72": "{{1.`72`}}",
+        "73": "{{1.`73`}}",
+        "74": "{{1.`74`}}",
+        "75": "{{1.`75`}}",
+        "76": "{{1.`76`}}",
+        "77": "{{1.`77`}}",
+        "78": "{{1.`78`}}",
+        "79": "{{1.`79`}}",
+        "80": "{{1.`80`}}",
+        "81": "{{1.`81`}}",
+        "82": "{{1.`82`}}",
+        "83": "{{1.`83`}}",
+        "84": "{{1.`84`}}",
+        "85": "{{1.`85`}}",
+        "86": "{{1.`86`}}",
+        "87": "{{1.`87`}}",
+        "88": "{{1.`88`}}",
+        "89": "{{1.`89`}}",
+        "90": "{{1.`90`}}",
+        "91": "{{1.`91`}}",
+        "92": "{{1.`92`}}",
+        "93": "{{1.`93`}}",
+        "94": "{{1.`94`}}",
+        "95": "{{1.`95`}}",
+        "96": "{{1.`96`}}",
+        "97": "{{1.`97`}}",
+        "98": "{{1.`98`}}",
+        "99": "{{1.`99`}}",
+        "100": "{{1.`100`}}",
+        "101": "{{1.`101`}}",
+        "102": "{{1.`102`}}",
+        "103": "{{1.`103`}}",
+        "__SHEET__": "{{1.`__SHEET__`}}",
+        "__IMTINDEX__": "{{1.`__IMTINDEX__`}}",
+        "__IMTLENGTH__": "{{1.`__IMTLENGTH__`}}",
+        "__ROW_NUMBER__": "{{1.`__ROW_NUMBER__`}}",
+        "__SPREADSHEET_ID__": "{{1.`__SPREADSHEET_ID__`}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 3,
+      "module": "util:SetVariable2",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "name": "REPLACE_WITH_NAME",
+        "scope": "REPLACE_WITH_SCOPE",
+        "value": "REPLACE_WITH_VALUE"
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 5,
+      "module": "util:SetVariable2",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "name": "REPLACE_WITH_NAME",
+        "scope": "REPLACE_WITH_SCOPE",
+        "value": "REPLACE_WITH_VALUE"
+      },
+      "metadata": {
+        "designer": {
+          "x": 900,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 19,
+      "module": "util:SetVariable2",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "name": "REPLACE_WITH_NAME",
+        "scope": "REPLACE_WITH_SCOPE",
+        "value": "REPLACE_WITH_VALUE"
+      },
+      "metadata": {
+        "designer": {
+          "x": 1200,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {
+        "handleErrors": false,
+        "useNewZLibDeCompress": true
+      },
+      "mapper": {
+        "ca": "",
+        "qs": [],
+        "url": "REPLACE_WITH_URL",
+        "gzip": true,
+        "method": "REPLACE_WITH_METHOD",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "REPLACE_WITH_HEADER_VALUE"
+          }
+        ],
+        "timeout": "",
+        "useMtls": false,
+        "authPass": "",
+        "authUser": "",
+        "bodyType": "",
+        "serializeUrl": false,
+        "shareCookies": false,
+        "parseResponse": false,
+        "followRedirect": true,
+        "useQuerystring": false,
+        "followAllRedirects": false,
+        "rejectUnauthorized": true
+      },
+      "metadata": {
+        "designer": {
+          "x": 1500,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 9,
+      "module": "builtin:BasicFeeder",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "array": "{{7.array}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 1800,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 18,
+      "module": "util:SetVariable2",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "name": "REPLACE_WITH_NAME",
+        "scope": "REPLACE_WITH_SCOPE",
+        "value": "{{2.data}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 2100,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 8,
+      "module": "json:ParseJSON",
+      "version": 1,
+      "parameters": {
+        "type": ""
+      },
+      "mapper": {
+        "json": "REPLACE_WITH_JSON"
+      },
+      "metadata": {
+        "designer": {
+          "x": 2400,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 16,
+      "module": "util:GetVariable2",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "name": "REPLACE_WITH_NAME"
+      },
+      "metadata": {
+        "designer": {
+          "x": 2700,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 11,
+      "module": "util:SetVariable2",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "name": "REPLACE_WITH_NAME",
+        "scope": "REPLACE_WITH_SCOPE",
+        "value": "{{replace(toString(16.dynamic_assistant); \"[\" + 8.tag + \"]\"; 8.value)}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 3000,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 13,
+      "module": "builtin:BasicAggregator",
+      "version": 1,
+      "parameters": {
+        "feeder": 8
+      },
+      "mapper": {
+        "tag": "{{8.tag}}",
+        "value": "{{8.value}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 3300,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 15,
+      "module": "util:GetVariable2",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "name": "REPLACE_WITH_NAME"
+      },
+      "metadata": {
+        "designer": {
+          "x": 3600,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 20,
+      "module": "json:ParseJSON",
+      "version": 1,
+      "parameters": {
+        "type": ""
+      },
+      "mapper": {
+        "json": "REPLACE_WITH_JSON"
+      },
+      "metadata": {
+        "designer": {
+          "x": 3900,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 21,
+      "module": "builtin:BasicAggregator",
+      "version": 1,
+      "parameters": {
+        "feeder": 20
+      },
+      "mapper": {
+        "name": "{{20.name}}",
+        "model": "{{20.model}}",
+        "voice": "{{20.voice}}",
+        "serverUrl": "{{20.serverUrl}}",
+        "transcriber": "{{20.transcriber}}",
+        "firstMessage": "{{20.firstMessage}}",
+        "hipaaEnabled": "{{20.hipaaEnabled}}",
+        "clientMessages": "{{20.clientMessages}}",
+        "endCallMessage": "{{20.endCallMessage}}",
+        "endCallPhrases": "{{20.endCallPhrases}}",
+        "serverMessages": "{{20.serverMessages}}",
+        "backgroundSound": "{{20.backgroundSound}}",
+        "recordingEnabled": "REPLACE_WITH_RECORDINGENABLED",
+        "voicemailMessage": "{{20.voicemailMessage}}",
+        "endCallFunctionEnabled": "{{20.endCallFunctionEnabled}}",
+        "dialKeypadFunctionEnabled": "{{20.dialKeypadFunctionEnabled}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 4200,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 29,
+      "module": "json:TransformToJSON",
+      "version": 1,
+      "parameters": {
+        "space": ""
+      },
+      "mapper": {
+        "object": "{{first(21.array)}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 4500,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 14,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {
+        "handleErrors": false,
+        "useNewZLibDeCompress": true
+      },
+      "mapper": {
+        "ca": "",
+        "qs": [],
+        "url": "https://api.vapi.ai/call/phone",
+        "data": "REPLACE_WITH_DATA",
+        "gzip": true,
+        "method": "REPLACE_WITH_METHOD",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "REPLACE_WITH_HEADER_VALUE"
+          }
+        ],
+        "timeout": "",
+        "useMtls": false,
+        "authPass": "",
+        "authUser": "",
+        "bodyType": "REPLACE_WITH_BODYTYPE",
+        "contentType": "application/json",
+        "serializeUrl": false,
+        "shareCookies": false,
+        "parseResponse": true,
+        "followRedirect": true,
+        "useQuerystring": false,
+        "followAllRedirects": false,
+        "rejectUnauthorized": true
+      },
+      "metadata": {
+        "designer": {
+          "x": 4800,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "sequential": false
+    }
+  }
+}

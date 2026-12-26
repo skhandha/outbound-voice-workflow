@@ -1,0 +1,69 @@
+{
+  "workflow": "Demo - Dynamic Cold Caller Sync Data ",
+  "platform": "Make.com",
+  "sequence": [
+    {
+      "id": 6,
+      "module": "gateway:CustomWebHook",
+      "configuration_fields": [
+        "maxResults"
+      ],
+      "branches": []
+    },
+    {
+      "id": 2,
+      "module": "google-sheets:filterRows",
+      "configuration_fields": [
+        "dateTimeRenderOption",
+        "filter",
+        "from",
+        "includesHeaders",
+        "sheetId",
+        "sortOrder",
+        "spreadsheetId",
+        "tableFirstRow",
+        "valueRenderOption"
+      ],
+      "branches": []
+    },
+    {
+      "id": 8,
+      "module": "openai-gpt-3:CreateCompletion",
+      "configuration_fields": [
+        "max_tokens",
+        "messages",
+        "model",
+        "n_completions",
+        "response_format",
+        "select",
+        "temperature",
+        "top_p"
+      ],
+      "branches": []
+    },
+    {
+      "id": 11,
+      "module": "json:ParseJSON",
+      "configuration_fields": [
+        "json",
+        "type"
+      ],
+      "branches": []
+    },
+    {
+      "id": 5,
+      "module": "google-sheets:updateRow",
+      "configuration_fields": [
+        "from",
+        "includesHeaders",
+        "mode",
+        "rowNumber",
+        "sheetId",
+        "spreadsheetId",
+        "valueInputOption",
+        "values"
+      ],
+      "branches": []
+    }
+  ]
+}

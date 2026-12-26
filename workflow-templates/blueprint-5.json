@@ -1,0 +1,151 @@
+{
+  "name": "Demo - Dynamic Cold Caller Sync Data ",
+  "flow": [
+    {
+      "id": 6,
+      "module": "gateway:CustomWebHook",
+      "version": 1,
+      "parameters": {
+        "maxResults": 1
+      },
+      "mapper": {},
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "google-sheets:filterRows",
+      "version": 2,
+      "parameters": {},
+      "mapper": {
+        "from": "REPLACE_WITH_FROM",
+        "filter": [
+          [
+            {
+              "a": "REPLACE_WITH_A",
+              "b": "{{replace(6.message.call.customer.number; \"+\"; emptystring)}}",
+              "o": "REPLACE_WITH_O"
+            }
+          ]
+        ],
+        "sheetId": "REPLACE_WITH_SHEETID",
+        "sortOrder": "asc",
+        "spreadsheetId": "REPLACE_WITH_SPREADSHEETID",
+        "tableFirstRow": "REPLACE_WITH_TABLEFIRSTROW",
+        "includesHeaders": true,
+        "valueRenderOption": "REPLACE_WITH_VALUERENDEROPTION",
+        "dateTimeRenderOption": "REPLACE_WITH_DATETIMERENDEROPTION"
+      },
+      "filter": {
+        "name": "REPLACE_WITH_NAME",
+        "conditions": [
+          [
+            {
+              "a": "{{6.message.type}}",
+              "b": "REPLACE_WITH_B",
+              "o": "REPLACE_WITH_O"
+            }
+          ]
+        ]
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 8,
+      "module": "openai-gpt-3:CreateCompletion",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "model": "REPLACE_WITH_MODEL",
+        "top_p": "REPLACE_WITH_TOP_P",
+        "select": "REPLACE_WITH_SELECT",
+        "messages": [
+          {
+            "role": "system",
+            "content": "REPLACE_WITH_CONTENT"
+          }
+        ],
+        "max_tokens": "REPLACE_WITH_MAX_TOKENS",
+        "temperature": "REPLACE_WITH_TEMPERATURE",
+        "n_completions": "REPLACE_WITH_N_COMPLETIONS",
+        "response_format": "text"
+      },
+      "metadata": {
+        "designer": {
+          "x": 577,
+          "y": -14
+        }
+      }
+    },
+    {
+      "id": 11,
+      "module": "json:ParseJSON",
+      "version": 1,
+      "parameters": {
+        "type": 26841
+      },
+      "mapper": {
+        "json": "{{8.choices[].message.content}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 877,
+          "y": -14
+        }
+      }
+    },
+    {
+      "id": 5,
+      "module": "google-sheets:updateRow",
+      "version": 2,
+      "parameters": {},
+      "mapper": {
+        "from": "REPLACE_WITH_FROM",
+        "mode": "REPLACE_WITH_MODE",
+        "values": {
+          "0": "{{2.`0`}}",
+          "1": "{{2.`1`}}",
+          "2": "REPLACE_WITH_2",
+          "3": "{{11.`Interest in Selling`}}",
+          "4": "{{11.`Property Address or Location`}}",
+          "5": "{{11.`Property Type`}}",
+          "6": "{{11.`Willingness for Follow-Up`}}",
+          "7": "{{11.`Preferred Time for Follow-Up`}}",
+          "8": "{{11.`Additional Notes`}}",
+          "9": "{{6.message.analysis.summary}}",
+          "10": "{{6.message.transcript}}",
+          "11": "{{6.message.recordingUrl}}"
+        },
+        "sheetId": "REPLACE_WITH_SHEETID",
+        "rowNumber": "{{2.`__ROW_NUMBER__`}}",
+        "spreadsheetId": "REPLACE_WITH_SPREADSHEETID",
+        "includesHeaders": true,
+        "valueInputOption": "REPLACE_WITH_VALUEINPUTOPTION"
+      },
+      "metadata": {
+        "designer": {
+          "x": 1308,
+          "y": -14
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "sequential": false
+    }
+  }
+}

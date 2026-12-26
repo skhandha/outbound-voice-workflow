@@ -1,0 +1,330 @@
+{
+  "workflow": "Demo - Dynamic Cold Caller (Vapi)",
+  "platform": "Make.com",
+  "sequence": [
+    {
+      "id": 1,
+      "module": "google-sheets:filterRows",
+      "configuration_fields": [
+        "dateTimeRenderOption",
+        "filter",
+        "from",
+        "includesHeaders",
+        "sheetId",
+        "sortOrder",
+        "spreadsheetId",
+        "tableFirstRow",
+        "valueRenderOption"
+      ],
+      "branches": []
+    },
+    {
+      "id": 7,
+      "module": "builtin:BasicAggregator",
+      "configuration_fields": [
+        "0",
+        "1",
+        "10",
+        "100",
+        "101",
+        "102",
+        "103",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "4",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "5",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "6",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "7",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79",
+        "8",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "87",
+        "88",
+        "89",
+        "9",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96",
+        "97",
+        "98",
+        "99",
+        "__IMTINDEX__",
+        "__IMTLENGTH__",
+        "__ROW_NUMBER__",
+        "__SHEET__",
+        "__SPREADSHEET_ID__",
+        "feeder"
+      ],
+      "branches": []
+    },
+    {
+      "id": 3,
+      "module": "util:SetVariable2",
+      "configuration_fields": [
+        "name",
+        "scope",
+        "value"
+      ],
+      "branches": []
+    },
+    {
+      "id": 5,
+      "module": "util:SetVariable2",
+      "configuration_fields": [
+        "name",
+        "scope",
+        "value"
+      ],
+      "branches": []
+    },
+    {
+      "id": 19,
+      "module": "util:SetVariable2",
+      "configuration_fields": [
+        "name",
+        "scope",
+        "value"
+      ],
+      "branches": []
+    },
+    {
+      "id": 2,
+      "module": "http:ActionSendData",
+      "configuration_fields": [
+        "authPass",
+        "authUser",
+        "bodyType",
+        "ca",
+        "followAllRedirects",
+        "followRedirect",
+        "gzip",
+        "handleErrors",
+        "headers",
+        "method",
+        "parseResponse",
+        "qs",
+        "rejectUnauthorized",
+        "serializeUrl",
+        "shareCookies",
+        "timeout",
+        "url",
+        "useMtls",
+        "useNewZLibDeCompress",
+        "useQuerystring"
+      ],
+      "branches": []
+    },
+    {
+      "id": 9,
+      "module": "builtin:BasicFeeder",
+      "configuration_fields": [
+        "array"
+      ],
+      "branches": []
+    },
+    {
+      "id": 18,
+      "module": "util:SetVariable2",
+      "configuration_fields": [
+        "name",
+        "scope",
+        "value"
+      ],
+      "branches": []
+    },
+    {
+      "id": 8,
+      "module": "json:ParseJSON",
+      "configuration_fields": [
+        "json",
+        "type"
+      ],
+      "branches": []
+    },
+    {
+      "id": 16,
+      "module": "util:GetVariable2",
+      "configuration_fields": [
+        "name"
+      ],
+      "branches": []
+    },
+    {
+      "id": 11,
+      "module": "util:SetVariable2",
+      "configuration_fields": [
+        "name",
+        "scope",
+        "value"
+      ],
+      "branches": []
+    },
+    {
+      "id": 13,
+      "module": "builtin:BasicAggregator",
+      "configuration_fields": [
+        "feeder",
+        "tag",
+        "value"
+      ],
+      "branches": []
+    },
+    {
+      "id": 15,
+      "module": "util:GetVariable2",
+      "configuration_fields": [
+        "name"
+      ],
+      "branches": []
+    },
+    {
+      "id": 20,
+      "module": "json:ParseJSON",
+      "configuration_fields": [
+        "json",
+        "type"
+      ],
+      "branches": []
+    },
+    {
+      "id": 21,
+      "module": "builtin:BasicAggregator",
+      "configuration_fields": [
+        "backgroundSound",
+        "clientMessages",
+        "dialKeypadFunctionEnabled",
+        "endCallFunctionEnabled",
+        "endCallMessage",
+        "endCallPhrases",
+        "feeder",
+        "firstMessage",
+        "hipaaEnabled",
+        "model",
+        "name",
+        "recordingEnabled",
+        "serverMessages",
+        "serverUrl",
+        "transcriber",
+        "voice",
+        "voicemailMessage"
+      ],
+      "branches": []
+    },
+    {
+      "id": 29,
+      "module": "json:TransformToJSON",
+      "configuration_fields": [
+        "object",
+        "space"
+      ],
+      "branches": []
+    },
+    {
+      "id": 14,
+      "module": "http:ActionSendData",
+      "configuration_fields": [
+        "authPass",
+        "authUser",
+        "bodyType",
+        "ca",
+        "contentType",
+        "data",
+        "followAllRedirects",
+        "followRedirect",
+        "gzip",
+        "handleErrors",
+        "headers",
+        "method",
+        "parseResponse",
+        "qs",
+        "rejectUnauthorized",
+        "serializeUrl",
+        "shareCookies",
+        "timeout",
+        "url",
+        "useMtls",
+        "useNewZLibDeCompress",
+        "useQuerystring"
+      ],
+      "branches": []
+    }
+  ]
+}
